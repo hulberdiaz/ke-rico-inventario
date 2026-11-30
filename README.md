@@ -77,3 +77,9 @@ de roles. No confíes únicamente en que un elemento esté oculto en la interfaz
 - No habilites códigos de depuración o registros sensibles en producción.
 - Usa contraseñas únicas y permisos mínimos para la cuenta de la base de datos.
 - Mantén fuera del control de versiones los archivos con secretos.
+
+## Respaldos
+
+El respaldo real de la información debe realizarse desde MySQL o desde el
+herramienta de administración utilizada. Los enlaces internos no sustituyen
+un procedimiento de copia de seguridad.
