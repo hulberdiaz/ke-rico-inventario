@@ -80,6 +80,6 @@ de roles. No confíes únicamente en que un elemento esté oculto en la interfaz
 
 ## Respaldos
 
-El respaldo real de la información debe realizarse desde MySQL o desde el
-herramienta de administración utilizada. Los enlaces internos no sustituyen
+El respaldo real de la información debe realizarse desde MySQL o desde una
+herramienta de administración. Los enlaces internos no sustituyen
 un procedimiento de copia de seguridad.
