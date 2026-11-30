@@ -71,3 +71,9 @@ de roles. No confíes únicamente en que un elemento esté oculto en la interfaz
 - Si falla Composer, confirma que PHP 8.2 o superior está disponible en `PATH`.
 - Si falla la conexión a MySQL, revisa Apache, MySQL y los datos de `.env`.
 - Si una ruta no abre, utiliza la URL con `public/index.php/login`.
+
+## Consideraciones de seguridad
+
+- No habilites códigos de depuración o registros sensibles en producción.
+- Usa contraseñas únicas y permisos mínimos para la cuenta de la base de datos.
+- Mantén fuera del control de versiones los archivos con secretos.
