@@ -2,6 +2,31 @@
 
 <?= $this->section('content') ?>
 <section class="panel">
+    <form class="filters" method="get" action="<?= site_url('inventario/movimientos') ?>">
+        <label>
+            <span>Buscar</span>
+            <input type="search" name="q" value="<?= esc($busqueda) ?>" placeholder="Producto, SKU o motivo">
+        </label>
+        <label>
+            <span>Tipo</span>
+            <select name="tipo">
+                <option value="">Todos</option>
+                <option value="Entrada" <?= $tipo === 'Entrada' ? 'selected' : '' ?>>Entrada</option>
+                <option value="Salida" <?= $tipo === 'Salida' ? 'selected' : '' ?>>Salida</option>
+                <option value="Ajuste" <?= $tipo === 'Ajuste' ? 'selected' : '' ?>>Ajuste</option>
+            </select>
+        </label>
+        <label>
+            <span>Desde</span>
+            <input type="date" name="desde" value="<?= esc($desde) ?>">
+        </label>
+        <label>
+            <span>Hasta</span>
+            <input type="date" name="hasta" value="<?= esc($hasta) ?>">
+        </label>
+        <button class="button" type="submit">Filtrar</button>
+        <a class="button button-outline" href="<?= site_url('inventario/movimientos') ?>">Limpiar</a>
+    </form>
     <?php if ($movimientos === []): ?>
         <p class="empty-state">No hay movimientos de inventario registrados.</p>
     <?php else: ?>

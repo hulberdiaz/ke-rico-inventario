@@ -189,11 +189,44 @@ class Inventario extends BaseController
     public function movimientos(): string
     {
         $db = db_connect();
+        $busqueda = trim((string) $this->request->getGet('q'));
+        $tipo = trim((string) $this->request->getGet('tipo'));
+        $desde = trim((string) $this->request->getGet('desde'));
+        $hasta = trim((string) $this->request->getGet('hasta'));
+
         $builder = $db->table('movimientos_inventario m')
             ->select('m.tipo, m.motivo, m.cantidad, m.stock_anterior, m.stock_nuevo, p.unidad_medida, m.creado_en, p.sku, p.nombre AS producto, u.nombre AS usuario, u.apellido AS apellido_usuario')
             ->join('productos p', 'p.id = m.producto_id')
             ->join('usuarios u', 'u.id = m.usuario_id')
             ->orderBy('m.creado_en', 'DESC');
+
+        if ($busqueda !== '') {
+            $builder->groupStart()
+                ->like('p.nombre', $busqueda)
+                ->orLike('p.sku', $busqueda)
+                ->orLike('m.motivo', $busqueda)
+                ->groupEnd();
+        }
+
+        if (in_array($tipo, ['Entrada', 'Salida', 'Ajuste'], true)) {
+            $builder->where('m.tipo', $tipo);
+        } else {
+            $tipo = '';
+        }
+
+        if (preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $desde, $fechaDesde)
+            && checkdate((int) $fechaDesde[2], (int) $fechaDesde[3], (int) $fechaDesde[1])) {
+            $builder->where('m.creado_en >=', $desde . ' 00:00:00');
+        } else {
+            $desde = '';
+        }
+
+        if (preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $hasta, $fechaHasta)
+            && checkdate((int) $fechaHasta[2], (int) $fechaHasta[3], (int) $fechaHasta[1])) {
+            $builder->where('m.creado_en <=', $hasta . ' 23:59:59');
+        } else {
+            $hasta = '';
+        }
 
         [$movimientos, $pager] = $this->paginar($builder, 25);
 
@@ -201,6 +234,10 @@ class Inventario extends BaseController
             'titulo'      => 'Movimientos de inventario',
             'movimientos' => $movimientos,
             'pager'       => $pager,
+            'busqueda'    => $busqueda,
+            'tipo'        => $tipo,
+            'desde'       => $desde,
+            'hasta'       => $hasta,
         ]);
     }
 
