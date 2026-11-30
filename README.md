@@ -89,3 +89,8 @@ un procedimiento de copia de seguridad.
 Mantén Apache apuntando a la raíz de WampServer y abre la aplicación mediante
 `public/index.php`. Evita exponer la raíz del proyecto fuera de un entorno local
 o de pruebas.
+
+## Módulos disponibles
+
+La interfaz incluye categorías, productos, compras, ventas, movimientos,
+reportes, usuarios y configuración. El acceso varía según el rol autenticado.
