@@ -104,3 +104,8 @@ productos y usuarios antes de interpretar o exportar resultados.
 
 Antes de compartir capturas o respaldos, elimina datos personales, credenciales
 e información fiscal o comercial que no sea necesaria.
+
+## Desarrollo
+
+Realiza cambios pequeños, ejecuta las pruebas disponibles y describe claramente
+las configuraciones o migraciones necesarias en cada commit.
