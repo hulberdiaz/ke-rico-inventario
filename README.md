@@ -19,6 +19,8 @@ compras, ventas y usuarios.
 
 ## Preparar una copia local
 
+Ejecuta los comandos siguientes desde la carpeta raíz del proyecto:
+
 1. Instala las dependencias con `composer install`.
 2. Copia `.env.example` como `.env` y configura la URL y los datos de conexión a
    tu base de datos.
