@@ -3,6 +3,13 @@
 Aplicación web en PHP y CodeIgniter 4 para administrar productos, existencias,
 compras, ventas y usuarios.
 
+## Funciones principales
+
+- Registro y consulta de productos.
+- Control de existencias y movimientos.
+- Registro de compras y ventas.
+- Reportes básicos e información de usuarios.
+
 ## Requisitos
 
 - PHP 8.2 o superior con las extensiones `intl`, `mbstring` y `mysqli`.
