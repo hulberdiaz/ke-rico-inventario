@@ -58,3 +58,10 @@ composer test
 
 El acceso a las operaciones debe verificarse mediante autenticación y filtros
 de roles. No confíes únicamente en que un elemento esté oculto en la interfaz.
+
+## Estructura del proyecto
+
+- `app/Controllers`: controladores HTTP.
+- `app/Models`: acceso y validación de datos.
+- `app/Views`: vistas del sistema.
+- `app/Config`: configuración de rutas y servicios.
