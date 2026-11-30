@@ -15,6 +15,7 @@ compras, ventas y usuarios.
 - PHP 8.2 o superior con las extensiones `intl`, `mbstring` y `mysqli`.
 - MySQL o MariaDB.
 - Composer.
+- WampServer o un entorno compatible con Apache.
 
 ## Preparar una copia local
 
