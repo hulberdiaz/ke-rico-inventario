@@ -94,3 +94,8 @@ o de pruebas.
 
 La interfaz incluye categorías, productos, compras, ventas, movimientos,
 reportes, usuarios y configuración. El acceso varía según el rol autenticado.
+
+## Reportes
+
+Los reportes se generan a partir de los registros almacenados. Verifica fechas,
+productos y usuarios antes de interpretar o exportar resultados.
