@@ -65,3 +65,9 @@ de roles. No confíes únicamente en que un elemento esté oculto en la interfaz
 - `app/Models`: acceso y validación de datos.
 - `app/Views`: vistas del sistema.
 - `app/Config`: configuración de rutas y servicios.
+
+## Solución rápida de problemas
+
+- Si falla Composer, confirma que PHP 8.2 o superior está disponible en `PATH`.
+- Si falla la conexión a MySQL, revisa Apache, MySQL y los datos de `.env`.
+- Si una ruta no abre, utiliza la URL con `public/index.php/login`.
