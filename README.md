@@ -99,3 +99,8 @@ reportes, usuarios y configuración. El acceso varía según el rol autenticado.
 
 Los reportes se generan a partir de los registros almacenados. Verifica fechas,
 productos y usuarios antes de interpretar o exportar resultados.
+
+## Privacidad de datos
+
+Antes de compartir capturas o respaldos, elimina datos personales, credenciales
+e información fiscal o comercial que no sea necesaria.
