@@ -39,6 +39,14 @@ contiene registros de usuarios/datos de prueba y debe revisarse antes de
 compartirlo. Para ejecutar la aplicación, solicita un esquema limpio y una base
 de datos de prueba; no uses datos de producción.
 
+## Ejecutar las pruebas
+
+Si las dependencias de desarrollo están instaladas, ejecuta:
+
+```bash
+composer test
+```
+
 ## Importante
 
 - No publiques `.env`, contraseñas ni datos reales.
