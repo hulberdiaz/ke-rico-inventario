@@ -53,3 +53,8 @@ composer test
 - Los respaldos y comprobantes disponibles en la aplicación son funciones
   internas de demostración; no equivalen a copias descargables ni a facturación
   electrónica.
+
+## Roles de acceso
+
+El acceso a las operaciones debe verificarse mediante autenticación y filtros
+de roles. No confíes únicamente en que un elemento esté oculto en la interfaz.
