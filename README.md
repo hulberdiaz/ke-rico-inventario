@@ -29,6 +29,11 @@ Ejecuta los comandos siguientes desde la carpeta raíz del proyecto:
 4. Inicia Apache y MySQL en WampServer. Abre:
    `http://localhost/invenkerico/public/index.php/login`
 
+## Configuración de la base de datos
+
+Define `database.default.hostname`, `database.default.database`,
+`database.default.username` y `database.default.password` en `.env`.
+
 El archivo local `kerico.sql` y `.env` no se incluyen en el paquete. El SQL
 contiene registros de usuarios/datos de prueba y debe revisarse antes de
 compartirlo. Para ejecutar la aplicación, solicita un esquema limpio y una base
