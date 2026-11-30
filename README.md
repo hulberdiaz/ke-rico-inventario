@@ -83,3 +83,9 @@ de roles. No confíes únicamente en que un elemento esté oculto en la interfaz
 El respaldo real de la información debe realizarse desde MySQL o desde una
 herramienta de administración. Los enlaces internos no sustituyen
 un procedimiento de copia de seguridad.
+
+## Ejecución local
+
+Mantén Apache apuntando a la raíz de WampServer y abre la aplicación mediante
+`public/index.php`. Evita exponer la raíz del proyecto fuera de un entorno local
+o de pruebas.
